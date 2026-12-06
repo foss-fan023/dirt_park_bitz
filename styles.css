@@ -10,3 +10,7 @@ body{font-size:17px}
 .value-card p{font-size:14px}
 .plan-note{font-size:12px}
 @media(max-width:760px){.hero-intro{font-size:16px}.intro-text p+p,.trails-heading>p,.work-copy>p:not(.eyebrow),.ideas>div>p:not(.eyebrow),.location-copy>p:not(.eyebrow),.contact>div>p:not(.eyebrow){font-size:15px}.value-card p{font-size:14px}}
+.trail-gallery figure{display:flex;flex-direction:column}
+.trail-gallery img{flex:none}
+.trail-plan img{width:70%;height:610px;object-fit:contain;margin:0 auto}
+@media(max-width:760px){.trail-plan img,.trail-render img{height:450px;aspect-ratio:auto}}
