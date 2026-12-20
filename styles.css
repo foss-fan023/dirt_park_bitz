@@ -15,3 +15,20 @@ body{font-size:17px}
 .trail-gallery img{flex:none}
 .trail-plan img{width:100%;height:610px;object-fit:contain;object-position:center top;transform:scale(.8);transform-origin:center}
 @media(max-width:760px){.trail-plan img,.trail-render img{height:450px;aspect-ratio:auto}}
+
+/* --- Barrierefreiheit / Accessibility --- */
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:8px;top:-72px;z-index:99;background:#fff;color:#101010;padding:13px 18px;font:800 12px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;transition:top .15s}
+.skip-link:focus,.skip-link:focus-visible{top:8px}
+a:focus-visible,button:focus-visible,iframe:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px rgba(16,16,16,.85)}
+.work .eyebrow,.location .eyebrow{color:#6c6865}
+.trails .section-label{color:#9c9895}
+.value-number{color:#6f6965}
+.work-strip{color:#6c6865}
+.coordinates span{color:#6c6865}
+.button-red{background:#d91f26}
+.button-red:hover{background:#c31a20}
+.ideas h2 span{color:#ff8a8d}
+.contact h2 span{color:#b06fe0}
+nav a{display:inline-flex;align-items:center;min-height:44px}
+footer a{display:inline-flex;align-items:center;min-height:44px;padding:4px 0}
