@@ -14,6 +14,7 @@ body{font-size:17px}
 .trail-gallery figure{display:flex;flex-direction:column}
 .trail-gallery img{flex:none}
 .trail-plan img{width:100%;height:610px;object-fit:contain;object-position:center top;transform:scale(.8);transform-origin:center}
+.trail-render img{width:100%;height:610px;object-fit:contain;object-position:center;transform:scale(.8);transform-origin:center}
 @media(max-width:760px){.trail-plan img,.trail-render img{height:450px;aspect-ratio:auto}}
 
 /* --- Barrierefreiheit / Accessibility --- */
